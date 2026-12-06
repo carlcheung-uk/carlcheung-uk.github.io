@@ -504,6 +504,15 @@ h1 {
   color: var(--ink-soft);
 }
 
+.project-caption {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.project-caption + p {
+  margin-top: 0.4rem;
+}
+
 .location {
   font-family: var(--serif);
   font-size: clamp(1.55rem, 3vw, 2rem);
